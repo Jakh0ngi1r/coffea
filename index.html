@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffea — Free Responsive Coffee Shop Website</title>
+  <meta name="description" content="Coffea coffee shop: the richest coffee in the city, special coffee and desserts, best coffee beans.">
+  <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/poppins-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="logo" href="#top">Coffea</a>
+
+      <nav class="nav" id="main-nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#top">home</a></li>
+          <li><a class="nav__link" href="#coffee">coffee</a></li>
+          <li><a class="nav__link" href="#dessert">bakery</a></li>
+          <li><a class="nav__link" href="#shop">shop</a></li>
+          <li><a class="nav__link" href="#about">about</a></li>
+          <li><a class="nav__link nav__link--strong" href="#login">login</a></li>
+        </ul>
+      </nav>
+
+      <a class="search-btn" href="#search" aria-label="Search">
+        <img src="images/icons/icon-search.svg" alt="" width="26" height="26">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__bg" src="images/hero.webp" alt="Cup of cappuccino with latte art surrounded by scattered coffee beans and spices" width="1920" height="1000" fetchpriority="high" decoding="async">
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Welcome</p>
+        <h1 class="hero__title" id="hero-title">We serve the richest coffee in the city!</h1>
+        <p class="hero__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor</p>
+        <a class="btn btn--light" href="#coffee">Order Now</a>
+      </div>
+    </section>
+
+    <section class="categories" aria-labelledby="categories-title">
+      <h2 class="sr-only" id="categories-title">Categories</h2>
+      <ul class="categories__list">
+        <li><a class="category" href="#coffee"><img src="images/icons/icon-hot-coffee.svg" alt="" width="82" height="82"><span>Hot Coffee</span></a></li>
+        <li><a class="category" href="#coffee"><img src="images/icons/icon-cold-coffee.svg" alt="" width="82" height="82"><span>Cold Coffee</span></a></li>
+        <li><a class="category" href="#coffee"><img src="images/icons/icon-cup-coffee.svg" alt="" width="82" height="82"><span>Cup Coffee</span></a></li>
+        <li><a class="category" href="#dessert"><img src="images/icons/icon-dessert.svg" alt="" width="82" height="82"><span>Dessert</span></a></li>
+      </ul>
+    </section>
+
+    <section class="products" id="coffee" aria-labelledby="coffee-title">
+      <h2 class="section-title" id="coffee-title">our special coffee</h2>
+      <div class="carousel" data-carousel>
+        <button class="carousel__btn" type="button" data-dir="-1" aria-label="Previous coffee">
+          <img src="images/icons/arrow-left.svg" alt="" width="71" height="71">
+        </button>
+        <ul class="carousel__track" role="list" tabindex="0" aria-label="Special coffee">
+          <li class="product">
+            <div class="product__media">
+              <img class="product__img" src="images/coffee-1.webp" alt="Cappuccino with latte art in a white cup on a blue saucer" width="334" height="364" loading="lazy" decoding="async">
+              <button class="product__like" type="button" aria-pressed="false" aria-label="Add to favourites">
+                <img src="images/icons/icon-heart.svg" alt="" width="33" height="33">
+              </button>
+            </div>
+            <h3 class="product__title">Lungo coffee</h3>
+            <p class="product__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+            <div class="product__footer">
+              <p class="product__price">Rs. 200</p>
+              <a class="btn btn--dark" href="#">Order Now</a>
+            </div>
+          </li>
+          <li class="product">
+            <div class="product__media">
+              <img class="product__img" src="images/coffee-2.webp" alt="Black coffee in a cup on a plate surrounded by green leaves, top view" width="334" height="364" loading="lazy" decoding="async">
+              <button class="product__like" type="button" aria-pressed="false" aria-label="Add to favourites">
+                <img src="images/icons/icon-heart.svg" alt="" width="33" height="33">
+              </button>
+            </div>
+            <h3 class="product__title">Lungo coffee</h3>
+            <p class="product__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+            <div class="product__footer">
+              <p class="product__price">Rs. 200</p>
+              <a class="btn btn--dark" href="#">Order Now</a>
+            </div>
+          </li>
+          <li class="product">
+            <div class="product__media">
+              <img class="product__img" src="images/coffee-3.webp" alt="Latte with a heart-shaped foam pattern in a dark red cup on a wooden table" width="334" height="364" loading="lazy" decoding="async">
+              <button class="product__like" type="button" aria-pressed="false" aria-label="Add to favourites">
+                <img src="images/icons/icon-heart.svg" alt="" width="33" height="33">
+              </button>
+            </div>
+            <h3 class="product__title">Lungo coffee</h3>
+            <p class="product__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+            <div class="product__footer">
+              <p class="product__price">Rs. 200</p>
+              <a class="btn btn--dark" href="#">Order Now</a>
+            </div>
+          </li>
+          <li class="product">
+            <div class="product__media">
+              <img class="product__img" src="images/coffee-4.webp" alt="Latte art in a yellow cup on a white saucer against a dark background" width="334" height="364" loading="lazy" decoding="async">
+              <button class="product__like" type="button" aria-pressed="false" aria-label="Add to favourites">
+                <img src="images/icons/icon-heart.svg" alt="" width="33" height="33">
+              </button>
+            </div>
+            <h3 class="product__title">Lungo coffee</h3>
+            <p class="product__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+            <div class="product__footer">
+              <p class="product__price">Rs. 200</p>
+              <a class="btn btn--dark" href="#">Order Now</a>
+            </div>
+          </li>
+        </ul>
+        <button class="carousel__btn" type="button" data-dir="1" aria-label="Next coffee">
+          <img src="images/icons/arrow-right.svg" alt="" width="71" height="71">
+        </button>
+      </div>
+    </section>
+
+    <section class="products products--last" id="dessert" aria-labelledby="dessert-title">
+      <h2 class="section-title" id="dessert-title">our special dessert</h2>
+      <div class="carousel" data-carousel>
+        <button class="carousel__btn" type="button" data-dir="-1" aria-label="Previous dessert">
+          <img src="images/icons/arrow-left.svg" alt="" width="71" height="71">
+        </button>
+        <ul class="carousel__track" role="list" tabindex="0" aria-label="Special desserts">
+          <li class="product">
+            <div class="product__media">
+              <img class="product__img" src="images/dessert-1.webp" alt="Two cups of latte art on a dark plate among leaves, top view" width="334" height="364" loading="lazy" decoding="async">
+              <button class="product__like" type="button" aria-pressed="false" aria-label="Add to favourites">
+                <img src="images/icons/icon-heart.svg" alt="" width="33" height="33">
+              </button>
+            </div>
+            <h3 class="product__title">Lungo coffee</h3>
+            <p class="product__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+            <div class="product__footer">
+              <p class="product__price">Rs. 200</p>
+              <a class="btn btn--dark" href="#">Order Now</a>
+            </div>
+          </li>
+          <li class="product">
+            <div class="product__media">
+              <img class="product__img" src="images/dessert-2.webp" alt="Cup of latte art on a round wooden board, top view" width="334" height="364" loading="lazy" decoding="async">
+              <button class="product__like" type="button" aria-pressed="false" aria-label="Add to favourites">
+                <img src="images/icons/icon-heart.svg" alt="" width="33" height="33">
+              </button>
+            </div>
+            <h3 class="product__title">Lungo coffee</h3>
+            <p class="product__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+            <div class="product__footer">
+              <p class="product__price">Rs. 200</p>
+              <a class="btn btn--dark" href="#">Order Now</a>
+            </div>
+          </li>
+          <li class="product">
+            <div class="product__media">
+              <img class="product__img product__img--flip" src="images/dessert-3.webp" alt="Cup of latte art on a dark blue background, top view" width="334" height="364" loading="lazy" decoding="async">
+              <button class="product__like" type="button" aria-pressed="false" aria-label="Add to favourites">
+                <img src="images/icons/icon-heart.svg" alt="" width="33" height="33">
+              </button>
+            </div>
+            <h3 class="product__title">Lungo coffee</h3>
+            <p class="product__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+            <div class="product__footer">
+              <p class="product__price">Rs. 200</p>
+              <a class="btn btn--dark" href="#">Order Now</a>
+            </div>
+          </li>
+          <li class="product">
+            <div class="product__media">
+              <img class="product__img" src="images/dessert-4.webp" alt="White cup of latte on a plate over a woven mat" width="334" height="364" loading="lazy" decoding="async">
+              <button class="product__like" type="button" aria-pressed="false" aria-label="Add to favourites">
+                <img src="images/icons/icon-heart.svg" alt="" width="33" height="33">
+              </button>
+            </div>
+            <h3 class="product__title">Lungo coffee</h3>
+            <p class="product__text">Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+            <div class="product__footer">
+              <p class="product__price">Rs. 200</p>
+              <a class="btn btn--dark" href="#">Order Now</a>
+            </div>
+          </li>
+        </ul>
+        <button class="carousel__btn" type="button" data-dir="1" aria-label="Next dessert">
+          <img src="images/icons/arrow-right.svg" alt="" width="71" height="71">
+        </button>
+      </div>
+    </section>
+
+    <section class="promo" id="shop" aria-labelledby="promo-title">
+      <img class="promo__img promo__img--left" src="images/beans-banner-left.webp" alt="Hand pouring roasted coffee beans from a wooden scoop" width="520" height="335" loading="lazy" decoding="async">
+      <div class="promo__body">
+        <h2 class="promo__title" id="promo-title">Check Out Our Best Coffee Beans</h2>
+        <a class="btn btn--brown" href="#shop">
+          Explore Out Products
+          <span class="chevrons" aria-hidden="true">
+            <img src="images/icons/icon-chevron.svg" alt="" width="20" height="20">
+            <img src="images/icons/icon-chevron.svg" alt="" width="20" height="20">
+          </span>
+        </a>
+      </div>
+      <img class="promo__img promo__img--right" src="images/beans-banner-right.webp" alt="Pile of roasted coffee beans" width="503" height="335" loading="lazy" decoding="async">
+    </section>
+
+    <section class="reviews" id="about" aria-labelledby="reviews-title">
+      <h2 class="reviews__title" id="reviews-title">
+        <span class="reviews__kicker">Come and Join</span>
+        <span class="section-title">our happy customers</span>
+      </h2>
+      <ul class="container reviews__list">
+        <li class="review">
+          <div class="review__head">
+            <div class="review__author">
+              <img class="review__avatar" src="images/avatar-side.webp" alt="Portrait of James Smith" width="56" height="56" loading="lazy" decoding="async">
+              <div>
+                <p class="review__name">James Smith</p>
+                <p class="review__role">Entrepreneur</p>
+              </div>
+            </div>
+            <img class="review__stars" src="images/icons/stars-4.svg" alt="Rated 4 out of 5" width="136" height="24" loading="lazy" decoding="async">
+          </div>
+          <blockquote class="review__text"><p>Lorem ipsum dolor sit amet, consectetur adipisicing ,Lorem ipsum dolor sit amet, consectetur adipisicing dolor sit amet, consectetur adipisicing elit,Lorem ipsum amet, consectetur adipisicing elit,Lorem ipsum dolor sit adipisicing elit,Lorem ipsum dolor sit dolor sit amet, consectetur adipisicing elit,</p></blockquote>
+        </li>
+        <li class="review review--active">
+          <div class="review__head">
+            <div class="review__author">
+              <img class="review__avatar" src="images/avatar-center.webp" alt="Portrait of James Smith" width="56" height="56" loading="lazy" decoding="async">
+              <div>
+                <p class="review__name">James Smith</p>
+                <p class="review__role">Entrepreneur</p>
+              </div>
+            </div>
+            <img class="review__stars" src="images/icons/stars-5.svg" alt="Rated 5 out of 5" width="136" height="24" loading="lazy" decoding="async">
+          </div>
+          <blockquote class="review__text"><p>Lorem ipsum dolor sit amet, consectetur adipisicing ,Lorem ipsum dolor sit amet, consectetur adipisicing dolor sit amet, consectetur adipisicing elit,Lorem ipsum amet, consectetur adipisicing elit,Lorem ipsum dolor sit adipisicing elit,Lorem ipsum dolor sit dolor sit amet, consectetur adipisicing elit,</p></blockquote>
+        </li>
+        <li class="review">
+          <div class="review__head">
+            <div class="review__author">
+              <img class="review__avatar" src="images/avatar-side.webp" alt="Portrait of James Smith" width="56" height="56" loading="lazy" decoding="async">
+              <div>
+                <p class="review__name">James Smith</p>
+                <p class="review__role">Entrepreneur</p>
+              </div>
+            </div>
+            <img class="review__stars" src="images/icons/stars-3.svg" alt="Rated 3 out of 5" width="136" height="24" loading="lazy" decoding="async">
+          </div>
+          <blockquote class="review__text"><p>Lorem ipsum dolor sit amet, consectetur adipisicing ,Lorem ipsum dolor sit amet, consectetur adipisicing dolor sit amet, consectetur adipisicing elit,Lorem ipsum amet, consectetur adipisicing elit,Lorem ipsum dolor sit adipisicing elit,Lorem ipsum dolor sit dolor sit amet, consectetur adipisicing elit,</p></blockquote>
+        </li>
+      </ul>
+      <img class="reviews__dots" src="images/icons/dots.svg" alt="" width="52" height="12">
+    </section>
+
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <img class="newsletter__img newsletter__img--left" src="images/beans-newsletter.webp" alt="Coffee beans scattered in the corner" width="482" height="321" loading="lazy" decoding="async">
+      <div class="newsletter__body">
+        <h2 class="newsletter__title" id="newsletter-title">Join in and ger 15% off!</h2>
+        <p class="newsletter__text">Subscribe to our newsletter in get 15% off discount code.</p>
+        <form class="newsletter__form" action="#" method="post">
+          <label class="field">
+            <span class="sr-only">Email address</span>
+            <img src="images/icons/icon-mail.svg" alt="" width="24" height="24">
+            <input type="email" name="email" placeholder="Email address" autocomplete="email" required>
+          </label>
+          <button class="btn btn--subscribe" type="submit">Subscribe</button>
+        </form>
+      </div>
+      <img class="newsletter__img newsletter__img--right" src="images/beans-newsletter.webp" alt="Coffee beans scattered in the corner" width="482" height="321" loading="lazy" decoding="async">
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <a class="footer__brand" href="#top" aria-label="Coffee — back to top"><span>C</span>offee</a>
+      <nav class="footer__col" aria-labelledby="f-privacy">
+        <h2 class="footer__title" id="f-privacy">Privacy</h2>
+        <ul class="footer__list">
+          <li><a href="#">Terms of use</a></li>
+          <li><a href="#">Privacy policy</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-labelledby="f-services">
+        <h2 class="footer__title" id="f-services">Services</h2>
+        <ul class="footer__list">
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Order ahead</a></li>
+          <li><a href="#">Menu</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-labelledby="f-about">
+        <h2 class="footer__title" id="f-about">About us</h2>
+        <ul class="footer__list">
+          <li><a href="#">Find a location</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Out story</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-labelledby="f-info">
+        <h2 class="footer__title" id="f-info">Infotnation</h2>
+        <ul class="footer__list">
+          <li><a href="#">Plons &amp; pricing</a></li>
+          <li><a href="#">Sell your prodcts</a></li>
+          <li><a href="#">Jobs</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <h2 class="footer__title footer__title--bold">Social media</h2>
+        <ul class="social">
+          <li><a href="#" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a></li>
+          <li><a href="#" aria-label="Instagram"><img src="images/icons/icon-instagram.svg" alt="" width="24" height="24"></a></li>
+          <li><a href="#" aria-label="Facebook"><img src="images/icons/icon-facebook.svg" alt="" width="24" height="24"></a></li>
+          <li><a href="#" aria-label="LinkedIn"><img src="images/icons/icon-linkedin.svg" alt="" width="24" height="24"></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
